@@ -74,7 +74,7 @@ below.
 | Nov 19     | Neural Networks I (Chapter 25)                               |[lecture21](http://www.cs.rpi.edu/~zaki/DMCOURSE/lectures/lecture21.pdf)|
 | Nov 23     | **NO CLASS** (Thanksgiving)                                       ||
 | Nov 26     | **NO CLASS** (Thanksgiving)                                       ||
-| Nov 30     | Neural Networks II (Chapter 25)                                 ||
+| Nov 30     | Neural Networks II (Chapter 25)                                 |[lecture22](http://www.cs.rpi.edu/~zaki/DMCOURSE/lectures/lecture22.pdf)|
 | Dec 03     | Hopfield Networks                                  ||
 | Dec 07     | Wrapup                            ||
 | Dec 10     | **EXAM III**                                                      ||

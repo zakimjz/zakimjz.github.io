@@ -23,7 +23,7 @@ Mohammed J. Zaki is a Professor and Department Head of `Computer Science <https:
 RPI. He is also the co-director for the NSF IUCRC `Center for Research Towards Advancing Financial Technologies (CRAFT) <https://www.stevens.edu/craft>`_. His research interests focus on novel data mining and
 machine learning techniques, particularly for learning from graph structured
 and textual data, with applications in bioinformatics, personal health and
-financial analytics. He has around 300 publications (and 6 patents),
+financial analytics. He has around 325 publications (and 7 patents),
 including the `Data Mining and Machine Learning
 <http://dataminingbook.info>`_ textbook (2nd Edition, Cambridge
 University Press, 2020). His research has won several best paper awards and nominations, including the
