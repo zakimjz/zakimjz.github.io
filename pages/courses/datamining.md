@@ -76,5 +76,5 @@ below.
 | Nov 26     | **NO CLASS** (Thanksgiving)                                       ||
 | Nov 30     | Neural Networks II (Chapter 25)                                 |[lecture22](http://www.cs.rpi.edu/~zaki/DMCOURSE/lectures/lecture22.pdf)|
 | Dec 03     | Recurrent NNs (Chapter 26)                                  |[lecture23](http://www.cs.rpi.edu/~zaki/DMCOURSE/lectures/lecture23.pdf)|
-| Dec 07     | Wrapup                            ||
+| Dec 07     | Wrapup                            |[lecture24](http://www.cs.rpi.edu/~zaki/DMCOURSE/lectures/lecture24.pdf)|
 | Dec 10     | **EXAM III**                                                      ||
